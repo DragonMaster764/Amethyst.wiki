@@ -8,8 +8,6 @@ Members Present: Micah, Danie, Tanner
   * Tanner: Functional Requirements 
   * Danie: Functional Requirements / UML / Intro 
 
-Below is the database schema we created to help with diagramming:
-
 ---
 
 # Database Schema
