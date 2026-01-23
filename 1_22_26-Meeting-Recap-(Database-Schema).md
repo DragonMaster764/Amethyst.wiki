@@ -4,7 +4,9 @@ Members Present: Micah, Danie, Tanner
 New Business:
 * Database Schema Created
 * Jobs assigned to be completed by Tuesday
-* > Test
+> Micah: UML Diagram / Intro
+> Tanner: Functional Requirements
+> Danie: Functional Requirements / UML / Intro
 
 Below is the database schema we created to help with diagramming:
 
