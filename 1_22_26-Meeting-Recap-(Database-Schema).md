@@ -1,7 +1,7 @@
 1/22/26
-Members Present: Micah, Danie, Tanner
+## Members Present: Micah, Danie, Tanner
 
-New Business:
+## New Business:
 * Database Schema Created
 * Jobs assigned to be completed by Tuesday
   * Micah: UML Diagram / Intro 
