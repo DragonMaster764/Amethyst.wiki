@@ -4,7 +4,7 @@ Members Present: Micah, Danie, Tanner
 New Business:
 * Database Schema Created
 * Jobs assigned to be completed by Tuesday
-** Test
+* > Test
 
 Below is the database schema we created to help with diagramming:
 
