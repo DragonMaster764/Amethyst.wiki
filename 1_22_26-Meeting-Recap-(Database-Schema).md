@@ -1,5 +1,5 @@
-1/22/26
-## Members Present: Micah, Danie, Tanner
+# 1/22/26
+Members Present: Micah, Danie, Tanner
 
 ## New Business:
 * Database Schema Created
