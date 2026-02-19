@@ -15,7 +15,7 @@ Before starting new work, ensure your local environment matches the team's lates
 
 1. Click the branch name in the bottom right corner of Visual Studio.
 2. Select **New Branch**.
-3. **Name:** Use the format `feature/your-feature-name` (e.g., `feature/login-validation`).
+3. **Name:** Use the format `feature/task#_your-feature-name` (e.g., `feature/001_login-validation`).
 4. **Based on:** Double-check that this dropdown says **develop**.
 5. Click **Create**.
 
